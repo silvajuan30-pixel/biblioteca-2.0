@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Biblioteca</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📚 Sistema de Biblioteca</h1>
+
+  <h2>Cadastro de Aluno</h2>
+  <input id="nomeAluno" placeholder="Nome">
+  <input id="turmaAluno" placeholder="Turma">
+  <button onclick="cadastrarAluno()">Cadastrar</button>
+
+  <h2>Cadastro de Livro</h2>
+  <input id="tituloLivro" placeholder="Título">
+  <input id="autorLivro" placeholder="Autor">
+  <button onclick="cadastrarLivro()">Cadastrar</button>
+
+  <h2>Consultas</h2>
+  <button onclick="listarAlunos()">Listar Alunos</button>
+  <button onclick="listarLivros()">Listar Livros</button>
+
+  <h2>Resultado</h2>
+  <pre id="output"></pre>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
